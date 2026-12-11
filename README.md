@@ -13,7 +13,7 @@ Ručno: `pip install -r requirements.txt` pa `python backend/app.py`.
 
 ## Kako radi
 - `backend/engine.py` – motor pravila: nivo 1 znaci upozorenja (hitnost), nivo 2 obrasci (ICHD-3, Bárány), nivo 3 okidači, učestala upotreba lijekova, nuspojave unijete terapije. Svaki rezultat navodi aktivirana pravila, činjenice i izvore.
-- `backend/drugs.py` – pozivi ka RxNorm i openFDA, paralelno, ukupni budžet 2,5 s, keš u SQLite, status svakog izvora (uživo / keš / istek / greška). Ako API ne radi, aplikacija nastavlja sa lokalnim pravilima.
+- `backend/drugs.py` – pozivi ka RxNorm i openFDA (svaki najviše 2,5 s), keš u SQLite, status svakog izvora (uživo / keš / istek / greška). Ako API ne radi, aplikacija nastavlja sa lokalnim pravilima.
 - `backend/nlp.py` – prepoznavanje znakova upozorenja u slobodnom tekstu (ključne riječi + negacija, bez ML-a).
 - `data/` – rječnik lijekova (naši nazivi → generički), prevodi termina, spisak izvora.
 - Opciona promjenljiva `OPENFDA_API_KEY` povećava kvotu openFDA.
@@ -31,28 +31,20 @@ Ručno: `pip install -r requirements.txt` pa `python backend/app.py`.
 ## Testovi
 `python -m unittest discover -s tests` (44 testa; mrežni pozivi su u testovima simulirani).
 
-## Ograničenja (važno za odbranu)
+## Ograničenja
 - Medicinska pravila su probna i **treba da ih pregleda ljekar** (vidi `docs/MEDICINSKA_PRAVILA.md`).
 - Rječnik lokalnih naziva lijekova je ograničen i treba ga provjeriti sa farmaceutom.
 - FAERS prijave ne dokazuju uzrok. Ograničenja openFDA: 240 zahtjeva/min i 1000/dan bez ključa.
-- Aplikacija nije testirana pod opterećenjem niti hostovana; za javni domen treba HTTPS (npr. iza Render/Railway/Nginx) i `NEURO_SECRET`.
+- Aplikacija nije testirana pod opterećenjem niti hostovana; za javni domen treba HTTPS i promjenljiva `NEURO_SECRET`.
 
 ## Dokaz da su podaci stvarni
 - U aplikaciji: **Pravila i izvori → Provjeri dostupnost izvora** (živi pozivi ka RxNorm i openFDA sa vremenom odziva), a svaki rezultat prikazuje trajanje analize i status svakog izvora (uživo / keš / greška).
 - Iz komandne linije: `python scripts/provjera_api.py Brufen Topamax` ispisuje stvarne odgovore (sastojak, termini iz FDA uputstva, najčešće FAERS prijave).
 - Za isprobavanje obrazaca: **Dnevnik → Dodaj demo epizode** (6 epizoda označenih [DEMO], uklanjaju se jednim klikom). To su primjeri unosa korisnika, ne podaci o lijekovima.
 
-## Objava (GitHub + javni domen sa HTTPS-om)
-GitHub (u folderu projekta):
-```
-git init
-git add .
-git commit -m "NeuroSavjetnik"
-git branch -M main
-git remote add origin https://github.com/KORISNIK/neurosavjetnik.git
-git push -u origin main
-```
-Hosting sa HTTPS-om (npr. Render.com, besplatan plan): New → Blueprint, izaberite repozitorijum; `render.yaml` je spreman. Napomena: na besplatnom planu baza (SQLite) se briše pri restartu, pa je pogodno za demonstraciju, ne za trajno čuvanje. Docker: `docker build -t neuro . && docker run -p 8000:8000 -v neurodata:/data neuro`.
+## Pokretanje na serveru
+Za javni pristup sa HTTPS-om može se koristiti hosting (npr. Render.com; `render.yaml` je pripremljen) ili Docker: `docker build -t neuro . && docker run -p 8000:8000 -v neurodata:/data neuro`.
+Na besplatnom hostingu SQLite baza se briše pri restartu, pa je pogodno za demonstraciju.
 
 ## Struktura interfejsa (`frontend/`)
 ES moduli bez build koraka. `index.html` (ljuska), `css/app.css` (dizajn tokeni, svijetli/tamni režim, responzivno),
