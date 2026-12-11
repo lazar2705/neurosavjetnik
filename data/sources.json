@@ -1,0 +1,8 @@
+{
+ "ichd3": {"title": "ICHD-3: International Classification of Headache Disorders, 3. izdanje (Headache Classification Committee of the IHS, Cephalalgia 2018)", "url": "https://ichd-3.org/", "verified": true, "note": "Kriterijumi za migrenu (1.1), prethodno potvrđeni u izvoru; ostali kriterijumi su preuzeti iz istog dokumenta i čekaju provjeru stručnjaka."},
+ "snnoop10": {"title": "Do TP i sar.: Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list. Neurology 2019", "url": "", "verified": false, "note": "Lista znakova upozorenja za sekundarne glavobolje; provjeriti izvorni članak."},
+ "stroke": {"title": "American Stroke Association: F.A.S.T. / BE-FAST znaci moždanog udara", "url": "https://www.stroke.org/", "verified": false, "note": "Opšte poznati znaci; provjeriti izvorni tekst."},
+ "barany": {"title": "Bárány Society: kriterijumi za BPPV (2015), Ménièreovu bolest (2015) i vestibularnu migrenu (2012)", "url": "https://www.jvr-web.org/", "verified": false, "note": "Pojednostavljeni probirni opis; dijagnozu postavlja ljekar."},
+ "openfda": {"title": "openFDA: Drug label i Drug adverse event (FAERS) API, U.S. FDA", "url": "https://open.fda.gov/apis/", "verified": true, "note": "Bez ključa: 240 zahtjeva u minuti i 1.000 dnevno po IP adresi (provjereno u dokumentaciji). Prijave nuspojava ne dokazuju uzročnost."},
+ "rxnorm": {"title": "RxNorm API, U.S. National Library of Medicine", "url": "https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html", "verified": true, "note": "Nije potrebna licenca za RxNorm API (provjereno u dokumentaciji). Baza je američka, pa lokalni nazivi lijekova mogu da se ne prepoznaju."}
+}

@@ -1,0 +1,17 @@
+{
+ "label_terms": {
+  "headache": "glavobolja", "migraine": "migrena", "dizziness": "vrtoglavica / ošamućenost", "vertigo": "vrtoglavica",
+  "syncope": "nesvjestica", "seizure": "epileptični napad", "convulsion": "konvulzije", "tremor": "drhtanje (tremor)",
+  "paresthesia": "trnjenje (parestezije)", "numbness": "utrnulost", "somnolence": "pospanost", "drowsiness": "pospanost",
+  "confusion": "smetenost", "tinnitus": "zujanje u ušima", "blurred vision": "zamagljen vid", "visual disturbance": "poremećaj vida",
+  "ataxia": "poremećaj koordinacije (ataksija)", "stroke": "moždani udar", "intracranial hypertension": "povišen pritisak u lobanji",
+  "hallucination": "halucinacije", "insomnia": "nesanica"
+ },
+ "meddra_terms": {
+  "HEADACHE": "glavobolja", "MIGRAINE": "migrena", "DIZZINESS": "vrtoglavica / ošamućenost", "VERTIGO": "vrtoglavica",
+  "SYNCOPE": "nesvjestica", "SEIZURE": "epileptični napad", "CONVULSION": "konvulzije", "TREMOR": "drhtanje (tremor)",
+  "PARAESTHESIA": "trnjenje", "HYPOAESTHESIA": "utrnulost", "SOMNOLENCE": "pospanost", "CONFUSIONAL STATE": "smetenost",
+  "TINNITUS": "zujanje u ušima", "VISION BLURRED": "zamagljen vid", "VISUAL IMPAIRMENT": "poremećaj vida",
+  "BALANCE DISORDER": "poremećaj ravnoteže", "CEREBROVASCULAR ACCIDENT": "moždani udar", "LOSS OF CONSCIOUSNESS": "gubitak svijesti"
+ }
+}

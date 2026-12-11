@@ -1,0 +1,420 @@
+{
+ "_napomena": "Primjer rječnika lokalnih/komercijalnih naziva lijekova → opšti (generički) naziv na engleskom, kakav koriste RxNorm i openFDA. Dopuniti uz provjeru (apoteka, registar lijekova). Naziv bez sigurne potvrde izostavljen; sve unose treba provjeriti u registru lijekova (CALIMS).",
+ "aliases": {
+  "paracetamol": {
+   "ingredients": [
+    "acetaminophen"
+   ]
+  },
+  "panadol": {
+   "ingredients": [
+    "acetaminophen"
+   ]
+  },
+  "efferalgan": {
+   "ingredients": [
+    "acetaminophen"
+   ]
+  },
+  "tylenol": {
+   "ingredients": [
+    "acetaminophen"
+   ]
+  },
+  "panadol extra": {
+   "ingredients": [
+    "acetaminophen",
+    "caffeine"
+   ],
+   "combination": true
+  },
+  "ibuprofen": {
+   "ingredients": [
+    "ibuprofen"
+   ]
+  },
+  "brufen": {
+   "ingredients": [
+    "ibuprofen"
+   ]
+  },
+  "nurofen": {
+   "ingredients": [
+    "ibuprofen"
+   ]
+  },
+  "aspirin": {
+   "ingredients": [
+    "aspirin"
+   ]
+  },
+  "acetilsalicilna kiselina": {
+   "ingredients": [
+    "aspirin"
+   ]
+  },
+  "diklofenak": {
+   "ingredients": [
+    "diclofenac"
+   ]
+  },
+  "diclofenac": {
+   "ingredients": [
+    "diclofenac"
+   ]
+  },
+  "voltaren": {
+   "ingredients": [
+    "diclofenac"
+   ]
+  },
+  "naklofen": {
+   "ingredients": [
+    "diclofenac"
+   ]
+  },
+  "naproksen": {
+   "ingredients": [
+    "naproxen"
+   ]
+  },
+  "naproxen": {
+   "ingredients": [
+    "naproxen"
+   ]
+  },
+  "ketonal": {
+   "ingredients": [
+    "ketoprofen"
+   ]
+  },
+  "ketoprofen": {
+   "ingredients": [
+    "ketoprofen"
+   ]
+  },
+  "metamizol": {
+   "ingredients": [
+    "metamizole"
+   ]
+  },
+  "novalgin": {
+   "ingredients": [
+    "metamizole"
+   ]
+  },
+  "analgin": {
+   "ingredients": [
+    "metamizole"
+   ]
+  },
+  "sumatriptan": {
+   "ingredients": [
+    "sumatriptan"
+   ]
+  },
+  "imigran": {
+   "ingredients": [
+    "sumatriptan"
+   ]
+  },
+  "rizatriptan": {
+   "ingredients": [
+    "rizatriptan"
+   ]
+  },
+  "maxalt": {
+   "ingredients": [
+    "rizatriptan"
+   ]
+  },
+  "zolmitriptan": {
+   "ingredients": [
+    "zolmitriptan"
+   ]
+  },
+  "zomig": {
+   "ingredients": [
+    "zolmitriptan"
+   ]
+  },
+  "eletriptan": {
+   "ingredients": [
+    "eletriptan"
+   ]
+  },
+  "relpax": {
+   "ingredients": [
+    "eletriptan"
+   ]
+  },
+  "naratriptan": {
+   "ingredients": [
+    "naratriptan"
+   ]
+  },
+  "naramig": {
+   "ingredients": [
+    "naratriptan"
+   ]
+  },
+  "almotriptan": {
+   "ingredients": [
+    "almotriptan"
+   ]
+  },
+  "cafergot": {
+   "ingredients": [
+    "ergotamine",
+    "caffeine"
+   ],
+   "combination": true
+  },
+  "ergotamin": {
+   "ingredients": [
+    "ergotamine"
+   ]
+  },
+  "topiramat": {
+   "ingredients": [
+    "topiramate"
+   ]
+  },
+  "topiramate": {
+   "ingredients": [
+    "topiramate"
+   ]
+  },
+  "topamax": {
+   "ingredients": [
+    "topiramate"
+   ]
+  },
+  "propranolol": {
+   "ingredients": [
+    "propranolol"
+   ]
+  },
+  "amitriptilin": {
+   "ingredients": [
+    "amitriptyline"
+   ]
+  },
+  "amitriptyline": {
+   "ingredients": [
+    "amitriptyline"
+   ]
+  },
+  "valproat": {
+   "ingredients": [
+    "valproic acid"
+   ]
+  },
+  "depakine": {
+   "ingredients": [
+    "valproic acid"
+   ]
+  },
+  "flunarizin": {
+   "ingredients": [
+    "flunarizine"
+   ]
+  },
+  "sibelium": {
+   "ingredients": [
+    "flunarizine"
+   ]
+  },
+  "kodein": {
+   "ingredients": [
+    "codeine"
+   ]
+  },
+  "tramadol": {
+   "ingredients": [
+    "tramadol"
+   ]
+  },
+  "aspirin protect": {
+   "ingredients": [
+    "aspirin"
+   ]
+  },
+  "voltaren rapid": {
+   "ingredients": [
+    "diclofenac"
+   ]
+  },
+  "diklofenak natrijum": {
+   "ingredients": [
+    "diclofenac"
+   ]
+  },
+  "ibuprofen forte": {
+   "ingredients": [
+    "ibuprofen"
+   ]
+  },
+  "naprosyn": {
+   "ingredients": [
+    "naproxen"
+   ]
+  },
+  "inderal": {
+   "ingredients": [
+    "propranolol"
+   ]
+  },
+  "propranolol hcl": {
+   "ingredients": [
+    "propranolol"
+   ]
+  },
+  "metoprolol": {
+   "ingredients": [
+    "metoprolol"
+   ]
+  },
+  "betaloc": {
+   "ingredients": [
+    "metoprolol"
+   ]
+  },
+  "amyzol": {
+   "ingredients": [
+    "amitriptyline"
+   ]
+  },
+  "cinarizin": {
+   "ingredients": [
+    "cinnarizine"
+   ]
+  },
+  "stugeron": {
+   "ingredients": [
+    "cinnarizine"
+   ]
+  },
+  "betahistin": {
+   "ingredients": [
+    "betahistine"
+   ]
+  },
+  "betaserc": {
+   "ingredients": [
+    "betahistine"
+   ]
+  },
+  "valproic acid": {
+   "ingredients": [
+    "valproic acid"
+   ]
+  },
+  "karbamazepin": {
+   "ingredients": [
+    "carbamazepine"
+   ]
+  },
+  "tegretol": {
+   "ingredients": [
+    "carbamazepine"
+   ]
+  },
+  "gabapentin": {
+   "ingredients": [
+    "gabapentin"
+   ]
+  },
+  "neurontin": {
+   "ingredients": [
+    "gabapentin"
+   ]
+  },
+  "venlafaksin": {
+   "ingredients": [
+    "venlafaxine"
+   ]
+  },
+  "venlafaxine": {
+   "ingredients": [
+    "venlafaxine"
+   ]
+  },
+  "candesartan": {
+   "ingredients": [
+    "candesartan"
+   ]
+  },
+  "kandesartan": {
+   "ingredients": [
+    "candesartan"
+   ]
+  },
+  "metoklopramid": {
+   "ingredients": [
+    "metoclopramide"
+   ]
+  },
+  "reglan": {
+   "ingredients": [
+    "metoclopramide"
+   ]
+  },
+  "domperidon": {
+   "ingredients": [
+    "domperidone"
+   ]
+  },
+  "motilium": {
+   "ingredients": [
+    "domperidone"
+   ]
+  },
+  "codeine": {
+   "ingredients": [
+    "codeine"
+   ]
+  },
+  "tramal": {
+   "ingredients": [
+    "tramadol"
+   ]
+  },
+  "melatonin": {
+   "ingredients": [
+    "melatonin"
+   ]
+  }
+ },
+ "classes": {
+  "simple_analgesic": [
+   "acetaminophen",
+   "aspirin",
+   "ibuprofen",
+   "naproxen",
+   "diclofenac",
+   "ketoprofen",
+   "metamizole"
+  ],
+  "triptan": [
+   "sumatriptan",
+   "rizatriptan",
+   "zolmitriptan",
+   "eletriptan",
+   "naratriptan",
+   "almotriptan",
+   "frovatriptan"
+  ],
+  "ergot": [
+   "ergotamine",
+   "dihydroergotamine"
+  ],
+  "opioid": [
+   "codeine",
+   "tramadol",
+   "morphine",
+   "oxycodone",
+   "hydrocodone"
+  ]
+ }
+}
